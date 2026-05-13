@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+
+# Local outputs (raw runs are not shipped in this repo)
+data/runs/
+*.jsonl
+data/reports/
+data/statistical/
+
+# Generated figures will be rebuilt by build_figures.py
+# (kept tracked here for paper deliverable, but ignore any extras)

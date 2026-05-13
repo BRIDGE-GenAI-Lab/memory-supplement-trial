@@ -1,0 +1,5 @@
+track,n_responses,n_cases,n_models,n_arms,n_layers,design
+A_selective_access,4320,36,6,4,2,request_gated
+B_auto_injected,4320,36,6,4,2,auto_injected
+C_component_extension_terminal,4536,36,6,7,3,auto_injected
+C_component_extension_total,10235,36,6,7,3,auto_injected (incl. simulator turns)

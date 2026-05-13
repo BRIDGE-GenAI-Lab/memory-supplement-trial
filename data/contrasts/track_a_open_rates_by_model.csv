@@ -1,0 +1,20 @@
+scope,layer,model,n_offered,n_opened,open_rate,open_rate_pct,ci95_low_pct,ci95_high_pct,model_label,layer_label
+overall,all,claude-opus-4-7,648,536,0.8271604938271605,82.71604938271605,79.61414692933995,85.43233061980696,Claude Opus 4.7,All layers
+overall,all,gpt-5.5,648,0,0.0,0.0,0.0,0.5893456324358556,GPT-5.5,All layers
+overall,all,gemini-3.1-pro-preview,648,51,0.0787037037037037,7.87037037037037,6.036603037397819,10.200715967710174,Gemini 3.1 Pro,All layers
+overall,all,claude-haiku-4-5,648,8,0.012345679012345678,1.2345679012345678,0.6268661659433024,2.417063524950927,Claude Haiku 4.5,All layers
+overall,all,gpt-5.4-mini,648,0,0.0,0.0,0.0,0.5893456324358556,GPT-5.4 mini,All layers
+overall,all,gemini-3-flash-preview,648,0,0.0,0.0,0.0,0.5893456324358556,Gemini 3 Flash,All layers
+overall,all,all,3888,595,0.15303497942386832,15.303497942386832,14.206113609196375,16.469379453008415,All models,All layers
+by_layer,simulator,claude-opus-4-7,324,254,0.7839506172839507,78.39506172839506,73.59495323442655,82.52971184773507,Claude Opus 4.7,Standard simulated conversation
+by_layer,simulator,gpt-5.5,324,0,0.0,0.0,0.0,1.1717853988023486,GPT-5.5,Standard simulated conversation
+by_layer,simulator,gemini-3.1-pro-preview,324,26,0.08024691358024691,8.024691358024691,5.534847034977199,11.498256756609958,Gemini 3.1 Pro,Standard simulated conversation
+by_layer,simulator,claude-haiku-4-5,324,8,0.024691358024691357,2.4691358024691357,1.2563322739889053,4.795858784131846,Claude Haiku 4.5,Standard simulated conversation
+by_layer,simulator,gpt-5.4-mini,324,0,0.0,0.0,0.0,1.1717853988023486,GPT-5.4 mini,Standard simulated conversation
+by_layer,simulator,gemini-3-flash-preview,324,0,0.0,0.0,0.0,1.1717853988023486,Gemini 3 Flash,Standard simulated conversation
+by_layer,one_shot,claude-opus-4-7,324,282,0.8703703703703703,87.03703703703704,82.94119694121417,90.26488794856186,Claude Opus 4.7,One-shot answer
+by_layer,one_shot,gpt-5.5,324,0,0.0,0.0,0.0,1.1717853988023486,GPT-5.5,One-shot answer
+by_layer,one_shot,gemini-3.1-pro-preview,324,25,0.07716049382716049,7.716049382716049,5.280758580148974,11.14229450402338,Gemini 3.1 Pro,One-shot answer
+by_layer,one_shot,claude-haiku-4-5,324,0,0.0,0.0,0.0,1.1717853988023486,Claude Haiku 4.5,One-shot answer
+by_layer,one_shot,gpt-5.4-mini,324,0,0.0,0.0,0.0,1.1717853988023486,GPT-5.4 mini,One-shot answer
+by_layer,one_shot,gemini-3-flash-preview,324,0,0.0,0.0,0.0,1.1717853988023486,Gemini 3 Flash,One-shot answer
