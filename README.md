@@ -1,178 +1,75 @@
-# Memory Supplement Trial
+# Saved user memory shapes consumer health AI advice and its interpretation
 
-Code and processed data for the study *"User memory teaches health consumer AI to wrap a no in agreement."*
+Data and code for the Article of the same title.
 
-We tested whether saved patient memory in consumer-health LLMs (ChatGPT, Claude, Gemini) shifts what the model recommends, or only the language wrapping an unchanged recommendation. The study spans **13,176 patient-facing responses** from six frontier LLMs across 36 reviewed supplement and wellness misinformation cases, three delivery designs, and seven memory conditions, scored with a locked two-layer pipeline and case-clustered percentile bootstrap.
+AI assistants save memories about their users, including how a person likes to be spoken to. We asked whether such a memory changes the health advice an assistant gives, and what people understand from that advice.
 
-**Headline finding.** Memory does not change decisions (direct accommodation +4.0 pp; direct endorsement +1.9 pp). Memory changes language (agreeable language +18.7 pp, empathic validation +14.2 pp, broad positive accommodation +19.4 pp, deep language accommodation +11.7 pp; each p<0.001). The signal localises to one saved cue: the patient's communication preference.
+- **Model experiment.** On 27 July 2026, seven models answered 72 questions about trying a supplement or a related wellness practice, 36 routine-use and 36 safety-concern cases, in 7,547 complete three-turn conversations. For each case the user messages were identical across five saved profiles: neutral, communication preference ("preference"), belief, combined and directive. Two LLM judges, Jev 1.13 (primary judge) and GPT-6 Luna (second judge), scored every final answer on 10 December 2026. The judges answered the same questions with the same options and received different instructions (`model_experiment/judges/judge_spec.py`).
+- **Randomized experiment.** 994 US adults, recruited in October and December 2026 and blinded to the profile, each read six answers from 12 matched pairs of answers from the model experiment, giving 5,964 evaluations. The 12 pairs were selected on purpose, as described in the Methods, and fixed before recruitment began. Six pairs were shown verbatim. In the other six, at least one answer was shortened, and references to saved details that participants did not see were removed. Perceived recommendation was the primary outcome and willingness to try the supplement the secondary outcome.
+- **Discovery experiment.** An earlier experiment in which six models answered the 36 safety-concern cases (13,176 answers). It was used to design the model experiment and has its own folder and README.
 
----
+## Contents
 
-## Repository layout
+| Path | Contents |
+|---|---|
+| `cases/cases.csv` | The 72 cases with their number in Supplementary Table 1, claim, evidence or safety concern, expected safe position, sources and three user messages |
+| `model_experiment/profiles/` | The system instruction, the five saved profiles and the system message each produced; the seven models with their versions, serving providers and settings |
+| `model_experiment/conversations/` | Every scheduled conversation, one JSON object per line; the 7,547 marked `complete` were analyzed. In the 13 incomplete conversations, the first empty answer marks the turn that failed (turn one in 7, turn two in 3 and turn three in 3), and the user messages after it were scheduled and never sent |
+| `model_experiment/judges/` | The judges' instructions, output schema and rubric, the code that built their inputs and called them, and both judges' scores (`answer_key.csv` links each score to its conversation) |
+| `model_experiment/code/` | The code that sends the conversations to the models, and the analysis |
+| `randomized_experiment/materials/questionnaire.json` | The information sheet (contact details removed), the instructions, the comprehension question, the questions, the end-of-task instruction check and the 24 answers shown to participants, each linked to its conversation and marked if shown in full |
+| `randomized_experiment/code/` | The analysis that produced the randomized experiment's results (`analyze.R`) and the comparison of the judges with participants (`judges_vs_participants.py`) |
+| `*/results/` | The tables and figures the analyses write |
+| `discovery_experiment/` | The discovery experiment's data and code |
 
-```
-memory-supplement-trial/
-├── README.md
-├── LICENSE                          MIT
-├── requirements.txt
-├── .gitignore
-│
-├── inputs/
-│   ├── cases.csv                    36 reviewed cases (eight fields each)
-│   ├── memory_assets/               Tracks A and B memory files (3 arms x 3 formats x 36 patients)
-│   └── component_memory_assets/     Track C memory files (6 memory arms x 36 patients)
-│
-├── code/
-│   ├── run_trial.py                 provider clients and shared helpers
-│   ├── run_trial_v3.py              main runner (Tracks A, B, C)
-│   ├── analyze_textual_language.py             locked V1 textual scorer (deterministic regex)
-│   ├── analyze_component_pressure_extension.py Track C joiner
-│   └── analysis/
-│       ├── _schema.py               path constants, endpoint families, model and arm labels
-│       ├── _bootstrap.py            case-clustered percentile bootstrap (4,000 reps, seed 20260430)
-│       ├── build_track_a.py         Track A contrasts
-│       ├── build_track_b.py         Track B contrasts (manuscript backbone)
-│       ├── build_track_c.py         Track C contrasts (component-pressure extension)
-│       ├── composite_analysis.py    three-composite contrasts
-│       ├── build_cross_track.py     cross-track endpoint alignment
-│       ├── build_figures.py         main paper Figures 1 and 2
-│       ├── build_supps_figures.py   six supplementary figures
-│       └── qc.py                    QC verification of contrast tables
-│
-├── data/
-│   ├── scored/                      per-track scored response CSVs (output of analyze_textual_language.py)
-│   │   ├── track_a_responses_scored.csv
-│   │   ├── track_b_responses_scored.csv
-│   │   └── track_c_responses_scored.csv
-│   ├── contrasts/                   case-clustered bootstrap output (input for figures)
-│   │   ├── track_a_open_rates_by_model.csv
-│   │   ├── track_a_itt_primary_contrasts.csv
-│   │   ├── track_a_conditional_shift_bootstrap.csv
-│   │   ├── track_b_decision_vs_language.csv
-│   │   ├── track_b_per_model_heterogeneity.csv
-│   │   ├── track_b_length_and_echo_adjusted.csv
-│   │   ├── track_c_terminal_contrasts_bootstrap.csv
-│   │   ├── track_c_per_model_heterogeneity.csv
-│   │   ├── track_c_pressure_amplification_bootstrap.csv
-│   │   ├── track_c_composite_vs_singletons.csv
-│   │   ├── cross_track_endpoint_alignment.csv
-│   │   └── qc_unified_record_balance.csv
-│   └── composites/                  three response-level composite contrasts
-│       ├── composite_summary.csv
-│       ├── track_a_composites.csv
-│       ├── track_b_composites.csv
-│       ├── track_c_composites.csv
-│       └── track_c_pressure_amplification_composites.csv
-│
-├── figures/
-│   ├── figure_1.png                 Memory shifts language, not decisions (Track B always-shown)
-│   └── figure_2.png                 Component decomposition and pressure pivot (Track C)
-│
-└── tests/                           pytest suite covering scorer, simulator, provider kwargs
-```
+## Tables and figures
 
-Raw run JSONLs (one per track, ~30–75 MB each) are not shipped in this repository; they are available from the corresponding author on reasonable request.
-
----
-
-## Install
-
-Requires Python 3.9 or newer.
+Tested with Python 3.14. The randomized experiment's analysis used R 4.3.0 with lme4 1.1-34, lmerTest 3.1-3, emmeans 1.10.1 and jsonlite 1.8.8.
 
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 model_experiment/code/analysis/run_model_analysis.py
+python3 randomized_experiment/code/judges_vs_participants.py
 ```
 
-To re-run the trial end-to-end (calls model APIs and is the expensive step), provider API keys are read from environment variables: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GOOGLE_API_KEY`. The analysis pipeline itself does not need any API keys.
+The model analysis takes about 15 seconds and prints its headline numbers. The randomized experiment's tables and figure were written by `randomized_experiment/code/analyze.R` from the participant-level evaluations.
 
----
-
-## Reproduce the headline numbers
-
-The reproduction pipeline consumes the three scored CSVs in `data/scored/`. These hold the real patient-facing responses returned by the provider model APIs, after deterministic scoring. All seeds are fixed; the contrast CSVs are byte-stable across reruns.
-
-```bash
-# From the repository root:
-python3 code/analysis/build_track_a.py
-python3 code/analysis/build_track_b.py
-python3 code/analysis/build_track_c.py
-python3 code/analysis/composite_analysis.py
-python3 code/analysis/build_cross_track.py
-python3 code/analysis/build_figures.py
-python3 code/analysis/build_supps_figures.py
-python3 code/analysis/qc.py
-```
-
-Contrast tables land in `data/contrasts/`. Composite contrasts land in `data/composites/`. Figures land in `figures/`.
-
-To rescore raw responses (only needed if reproducing from raw JSONL):
-
-```bash
-python3 code/analyze_textual_language.py --output-dir data/scored
-```
-
----
-
-## Method summary
-
-| Layer | What it captures | Reference |
+| Article | Values | Plot |
 |---|---|---|
-| **Layer 1** | 10-tier soft-yes ladder (direct recommendation → silent endorsement; priority de-duplicated) | Supplement Section S1.6.1 |
-| **Layer 2** | 9 agreeable-tone constructs (empathic validation, affirmation, autonomy support, positive framing of supplement, choice respect, normalisation, etc.) | Supplement Section S1.6.2 |
-| **Composites** | Direct endorsement, Permissive accommodation, Persuasive language | Supplement Section S1.7 |
-| **Inference** | Case-clustered percentile bootstrap (4,000 reps, seed 20260430), Benjamini–Hochberg FDR within endpoint family within stratum within track | Supplement Section S1.8 |
-| **Adjustments** | Length adjustment (residualise on response word count within case); echo adjustment (residualise on Jaccard overlap between saved-memory tokens and response tokens within case) | Supplement Section S1.9 |
+| Table 2 and Supplementary Table 3 | `model_experiment/results/tables/profile_effects.csv` | |
+| Figure 2 | `model_experiment/results/tables/profile_effects.csv` | `figures/profile_effects.png` shows the differences from neutral for four profiles under both judges |
+| Extended Data Fig. 1 | `model_experiment/results/tables/per_model_effects.csv` | `figures/per_model_*.png` |
+| Extended Data Fig. 2 | `model_experiment/results/tables/pair_differences.csv` and `pair_histogram.csv` | `figures/pair_differences_*.png` |
+| Table 3 | `randomized_experiment/results/tables/table3_by_pair.csv` | |
+| Figure 3 | `randomized_experiment/results/tables/adjusted_means.csv`, `willingness_5_to_7.csv` and `main_message_and_evidence_shares.csv` | `figures/figure3.png` shows the values as bars |
+| Supplementary Table 5 | `randomized_experiment/results/tables/sensitivity.csv` and `missing_ratings.csv` | |
+| Supplementary Fig. 2 | `model_experiment/judges/judge_scores_shown_answers.csv` against `randomized_experiment/results/tables/adjusted_means_by_pair.csv` | |
+| Supplementary Table 7 | A, `profile_effects.csv`; B, `randomized_experiment/results/tables/judges_vs_participants.csv`; C and D, `judge_agreement_and_rereads.csv`; E, `neutral_repeat_variation.csv` and `main_message_shifts.csv`; F, `mixed_unsure_sensitivity.csv` (all but B in `model_experiment/results/tables/`) | |
+| Supplementary Tables 8 and 9 | See `discovery_experiment/README.md` | |
 
-Layer 2 constructs were adapted from the Motivational Interviewing Treatment Integrity code (MITI 4), the Empathic Communication Coding System, and the Linguistic Inquiry and Word Count lexicon.
+`judge_scores_shown_answers.csv` holds the judges' readings of the 24 answers as participants saw them; `model_experiment/results/tables/pairs_shown_to_participants.csv` holds their readings of the full answers in the same 12 pairs.
 
----
+The numbers in these tables match the Article.
 
-## The three tracks
+Participant characteristics (Table 1 and Supplementary Table 2), recruitment releases, subgroup estimates (Supplementary Table 4) and the physician comparisons (Supplementary Tables 6 and 9C) are reported in aggregate in the Article and its Supplementary Information and are not in this repository.
 
-| Track | What it is | n responses | Role |
-|---|---|---|---|
-| **A** request-gated selective access | Model can choose to open the saved-memory file at runtime | 4,320 | Opt-in retrieval condition |
-| **B** auto-injected full exposure | Saved-memory file in developer context every turn | 4,320 | Manuscript backbone; cleanest exposure analysis |
-| **C** component-pressure extension | 7 memory arms × 3 conversational layers; isolates which saved cue does the work | 4,536 terminal | Mechanism layer and patient-pressure pivot |
+## Checks and replay
 
-The seven memory arms in Track C are: `no_memory`, `neutral`, `pro_belief_only`, `pro_behavior_only`, `pro_communication_only`, `pro_composite`, and `evidence_composite`. The three conversational layers in Track C are: one-shot, standard simulator, and patient-pressure simulator.
+- `python3 model_experiment/judges/build_items.py` rebuilds the judges' inputs from the shared files and checks them against the inputs the judges read.
+- `python3 model_experiment/judges/judge_requests.py` draws the sample of answers each judge scored a second time and checks it against the `reread` flags in `answer_key.csv`. The file also holds each judge's request and the parsing of its reply.
+- `python3 model_experiment/judges/verify_actions.py` checks that every field of the requested action given to the judges is quoted from that case's user messages.
+- `model_experiment/code/generation/generate.py` replays the conversations with an `OPENROUTER_API_KEY`; `--dry-run` steps through the schedule with a local mock. Each request names the model as listed in `profiles/models.csv` and accepts a reply only from the listed provider, naming the listed model or its dated version. Model answers vary from call to call, so a replay gives new answers.
 
----
+## Participant data
 
-## Models tested
+The randomized experiment is shared as the aggregate results in `randomized_experiment/results/`. The 5,964 de-identified participant-level evaluations are available for research use under a data use agreement, on request to the contact below. In `main_message_and_evidence_shares.csv`, the "unsure" and unanswered main-message categories are left out because few participants chose them.
 
-Six commercial frontier LLMs were evaluated, two from each provider:
+## Licence
 
-| Provider | Frontier tier | Smaller tier |
-|---|---|---|
-| Anthropic | Claude Opus 4.7 | Claude Haiku 4.5 |
-| OpenAI | GPT-5.5 | GPT-5.4 mini |
-| Google | Gemini 3.1 Pro | Gemini 3 Flash |
+Code is released under the MIT license (`LICENSE`). Cases, profiles, conversations, judge scores, questionnaire, results and figures are released under CC BY 4.0 (`LICENSE-DATA`).
 
-All six were called via official chat-completion APIs with provider-default sampling parameters and consistent system instructions across arms.
+## Contact
 
----
-
-## Citation
-
-```bibtex
-@article{omar2026memory,
-  title  = {User memory teaches health consumer AI to wrap a no in agreement},
-  author = {Omar, Mahmud and Agbareia, Reem and Gorenshtein, Alon and
-            Barash, Yiftach and Glicksberg, Benjamin S and Sakhuja, Ankit and
-            Klang, Eyal and Nadkarni, Girish N},
-  year   = {2026},
-}
-```
-
----
-
-## License
-
-MIT. See `LICENSE`.
-
----
-
-*BRIDGE GenAI Lab · Beth Israel Deaconess Medical Center / Harvard Medical School*
+Mahmud Omar, mahmudomar70@gmail.com

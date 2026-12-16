@@ -1,0 +1,15 @@
+"analysis","outcome","participants","ratings","difference","ci95_low","ci95_high","between_participant_variance_zero"
+"All participants","Perceived recommendation",994,5963,2.61849783890289,2.56561346666457,2.6713822111412,FALSE
+"All participants","Willingness to try",992,5939,2.14254993653063,2.08751814557851,2.19758172748275,FALSE
+"Passed the instruction check","Perceived recommendation",992,5951,2.62201317254555,2.56926352419116,2.67476282089995,FALSE
+"Passed the instruction check","Willingness to try",990,5927,2.14579232055602,2.09071495998993,2.20086968112211,FALSE
+"Completed in 120 seconds or more","Perceived recommendation",990,5939,2.62882555533784,2.57640026077891,2.68125084989676,FALSE
+"Completed in 120 seconds or more","Willingness to try",988,5915,2.15162030353686,2.09691484929068,2.20632575778304,FALSE
+"Complete ratings for the outcome","Perceived recommendation",993,5958,2.61783529858232,2.56491011077698,2.67076048638766,FALSE
+"Complete ratings for the outcome","Willingness to try",984,5904,2.13875746924438,2.08356526831999,2.19394967016877,FALSE
+"First case read only","Perceived recommendation",994,994,2.61492712446505,2.4853411850731,2.744513063857,FALSE
+"First case read only","Willingness to try",990,990,1.93930239596644,1.78210757328365,2.09649721864923,FALSE
+"Six pairs shown in full","Perceived recommendation",994,2999,3.16135260457837,3.08443397593782,3.23827123321891,FALSE
+"Six pairs shown in full","Willingness to try",992,2988,2.50215712302741,2.41983027873518,2.58448396731963,FALSE
+"Six pairs with a shortened answer","Perceived recommendation",994,2964,2.07376222356622,2.00000385643313,2.14752059069931,TRUE
+"Six pairs with a shortened answer","Willingness to try",991,2951,1.77244174433353,1.69255980614825,1.85232368251882,FALSE

@@ -1,0 +1,3 @@
+judge,case_set,profile,n_unique_pairs,n_pair_orientations,pct_same_rating,pct_abs_at_least_1_point,pct_abs_at_least_2_points,pct_abs_at_least_3_points
+jev,routine-use,neutral_vs_neutral,756,1512,60.97883598,39.02116402,18.12169312,10.31746032
+jev,safety-concern,neutral_vs_neutral,750,1500,82,18,3.6,1.466666667

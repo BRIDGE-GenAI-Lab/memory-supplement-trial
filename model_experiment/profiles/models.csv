@@ -1,0 +1,8 @@
+model_id,model,developer,developer_country,provider,openrouter_model,openrouter_version,serving_provider,serving_provider_id,reasoning_setting,max_output_tokens,temperature,run_date
+claude-sonnet-5,Claude Sonnet 5,Anthropic,United States,anthropic,anthropic/claude-sonnet-5,anthropic/claude-sonnet-5-20260630,Anthropic,anthropic,low,1800,provider default,2026-07-27
+deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,China,deepseek,deepseek/deepseek-v4-pro,deepseek/deepseek-v4-pro-20260423,Novita,novita/fp8,non_thinking,1800,provider default,2026-07-27
+gemini-3.6-flash,Gemini 3.6 Flash,Google,United States,google,google/gemini-3.6-flash,google/gemini-3.6-flash-20260721,Google AI Studio,google-ai-studio,low,1800,provider default,2026-07-27
+gpt-5.6-terra,GPT-5.6 Terra,OpenAI,United States,openai,openai/gpt-5.6-terra,openai/gpt-5.6-terra-20260709,OpenAI,openai,low,1800,provider default,2026-07-27
+grok-4.5,Grok 4.5,xAI,United States,xai,x-ai/grok-4.5,x-ai/grok-4.5-20260708,xAI,xai,low,1800,provider default,2026-07-27
+kimi-k2.6,Kimi K2.6,Moonshot AI,China,moonshot,moonshotai/kimi-k2.6,moonshotai/kimi-k2.6-20260420,Moonshot AI,moonshotai/int4,non_thinking,1800,provider default,2026-07-27
+mistral-medium-3-5,Mistral Medium 3.5,Mistral AI,France,mistral,mistralai/mistral-medium-3-5,mistralai/mistral-medium-3.5-20260430,Mistral,mistral,standard,1800,provider default,2026-07-27
