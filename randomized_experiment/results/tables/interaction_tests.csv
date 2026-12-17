@@ -1,0 +1,11 @@
+"outcome","comparison","groups","participants","participants_left_out","df","p"
+"Perceived recommendation","Age (years)","18 to 29; 30 to 44; 45 to 59; 60 or older",994,0,3,0.0463878679093666
+"Willingness to try","Age (years)","18 to 29; 30 to 44; 45 to 59; 60 or older",994,0,3,0.258070804746883
+"Perceived recommendation","Sex","Female; Male",986,8,1,0.935916886312764
+"Willingness to try","Sex","Female; Male",986,8,1,0.634540571170438
+"Perceived recommendation","Ethnicity","White; Black; Asian; Mixed or other",965,29,3,0.574553959238253
+"Willingness to try","Ethnicity","White; Black; Asian; Mixed or other",965,29,3,0.249169538878774
+"Perceived recommendation","Ethnicity, White against all other groups","White; All other groups",965,29,1,0.266702970063814
+"Willingness to try","Ethnicity, White against all other groups","White; All other groups",965,29,1,0.95263647925579
+"Perceived recommendation","Recruitment release","October; December",994,0,1,0.0534913514939671
+"Willingness to try","Recruitment release","October; December",994,0,1,0.000715290058549183

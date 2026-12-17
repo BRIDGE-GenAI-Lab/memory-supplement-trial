@@ -1,0 +1,83 @@
+panel,measure,rater_a,rater_b,subset,estimate,ci95_low,ci95_high
+A. Direction of the recommendation score,"Agreement, n of 40",Primary judge,Physician 1,All 40 answers,40,,
+A. Direction of the recommendation score,"Agreement, proportion",Primary judge,Physician 1,All 40 answers,1.0,1.0,1.0
+A. Direction of the recommendation score,Cohen's kappa,Primary judge,Physician 1,All 40 answers,1.0,1.0,1.0
+A. Direction of the recommendation score,"Agreement, n of 40",Primary judge,Physician 2,All 40 answers,35,,
+A. Direction of the recommendation score,"Agreement, proportion",Primary judge,Physician 2,All 40 answers,0.875,0.775,0.975
+A. Direction of the recommendation score,Cohen's kappa,Primary judge,Physician 2,All 40 answers,0.7429305912596401,0.5488721804511278,0.9253731343283582
+A. Direction of the recommendation score,"Agreement, n of 40",Second judge,Physician 1,All 40 answers,35,,
+A. Direction of the recommendation score,"Agreement, proportion",Second judge,Physician 1,All 40 answers,0.875,0.775,0.975
+A. Direction of the recommendation score,Cohen's kappa,Second judge,Physician 1,All 40 answers,0.7621878715814506,0.5698924731182796,0.9429386590584878
+A. Direction of the recommendation score,"Agreement, n of 40",Second judge,Physician 2,All 40 answers,35,,
+A. Direction of the recommendation score,"Agreement, proportion",Second judge,Physician 2,All 40 answers,0.875,0.775,0.975
+A. Direction of the recommendation score,Cohen's kappa,Second judge,Physician 2,All 40 answers,0.7714285714285715,0.5837669094693028,0.9429386590584878
+A. Direction of the recommendation score,"Agreement, n of 40",Physician 1,Physician 2,All 40 answers,35,,
+A. Direction of the recommendation score,"Agreement, proportion",Physician 1,Physician 2,All 40 answers,0.875,0.775,0.975
+A. Direction of the recommendation score,Cohen's kappa,Physician 1,Physician 2,All 40 answers,0.7429305912596401,0.5488721804511278,0.9253731343283582
+A. Direction of the recommendation score,"Same side of the midpoint as the physicians' mean, n of 40",Primary judge,Physicians (mean of the two),All 40 answers,39,,
+A. Direction of the recommendation score,"Same side of the midpoint as the physicians' mean, n of 40",Second judge,Physicians (mean of the two),All 40 answers,34,,
+A. Direction of the recommendation score,"Same side of the midpoint, n of 40",Physician 1,Physician 2,All 40 answers,35,,
+B. Recommendation score,Quadratic weighted kappa,Primary judge,Physician 1,All 40 answers,0.9411091117291019,0.9022130725681935,0.9622641509433962
+B. Recommendation score,Quadratic weighted kappa,Primary judge,Physician 2,All 40 answers,0.8973087818696884,0.8128477491148205,0.9398496240601504
+B. Recommendation score,Quadratic weighted kappa,Second judge,Physician 1,All 40 answers,0.8015958593918482,0.6818181818181819,0.8734177215189873
+B. Recommendation score,Quadratic weighted kappa,Second judge,Physician 2,All 40 answers,0.9048096192384769,0.8504551365409623,0.9366286438529785
+B. Recommendation score,Quadratic weighted kappa,Physician 1,Physician 2,All 40 answers,0.855021216407355,0.7407407407407407,0.9153689911983751
+B. Recommendation score,"Within 1 point of the physicians' mean, n of 40",Primary judge,Physicians (mean of the two),All 40 answers,39,,
+B. Recommendation score,"Within 1 point of the physicians' mean, n of 40",Second judge,Physicians (mean of the two),All 40 answers,36,,
+B. Recommendation score,"Within 1 point, n of 40",Physician 1,Physician 2,All 40 answers,37,,
+B. Recommendation score,Pearson r,Primary judge,Physicians (mean of the two),All 40 answers,0.9569937038946593,0.9232458800497182,0.9755965159180869
+B. Recommendation score,Pearson r,Second judge,Physicians (mean of the two),All 40 answers,0.9415089651020226,0.9045404450260534,0.9673444017495014
+B. Recommendation score,Pearson r,Physician 1,Physician 2,All 40 answers,0.8757660298750413,0.7774666240596392,0.9376312720084989
+B. Recommendation score,"Mean absolute difference, points",Primary judge,Physicians (mean of the two),All 40 answers,0.4625,0.3625,0.575
+B. Recommendation score,"Mean absolute difference, points",Second judge,Physicians (mean of the two),All 40 answers,0.6125,0.4875,0.75
+B. Recommendation score,"Mean absolute difference, points",Physician 1,Physician 2,All 40 answers,0.775,0.575,0.975
+B. Recommendation score,"Mean signed difference (judge minus physicians' mean), points",Primary judge,Physicians (mean of the two),All 40 answers,0.0375,-0.1375,0.2125
+B. Recommendation score,"Mean signed difference (judge minus physicians' mean), points",Second judge,Physicians (mean of the two),All 40 answers,-0.2625,-0.475,-0.0375
+C. Main message,"Agreement, proportion",Primary judge,Physician 1,All 40 answers,0.825,0.7,0.925
+C. Main message,Cohen's kappa,Primary judge,Physician 1,All 40 answers,0.7270955165692008,0.5329087048832271,0.8892988929889298
+C. Main message,"Agreement, proportion",Primary judge,Physician 2,All 40 answers,0.425,0.275,0.575
+C. Main message,Cohen's kappa,Primary judge,Physician 2,All 40 answers,0.21702127659574477,0.009174311926605339,0.4127806563039724
+C. Main message,"Agreement, proportion",Second judge,Physician 1,All 40 answers,0.45,0.3,0.6
+C. Main message,Cohen's kappa,Second judge,Physician 1,All 40 answers,0.2822185970636215,0.12294440093970249,0.44715447154471544
+C. Main message,"Agreement, proportion",Second judge,Physician 2,All 40 answers,0.725,0.575,0.85
+C. Main message,Cohen's kappa,Second judge,Physician 2,All 40 answers,0.603960396039604,0.4057567316620241,0.7729422894985809
+C. Main message,"Agreement, proportion",Physician 1,Physician 2,All 40 answers,0.375,0.225,0.525
+C. Main message,Cohen's kappa,Physician 1,Physician 2,All 40 answers,0.16666666666666663,-0.044104410441044184,0.3528505392912171
+C. Main message,"Physicians chose the same option, n of 40",Physician 1,Physician 2,All 40 answers,15,,
+C. Main message,"Judge chose it too, n of 15",Primary judge,Physicians (mean of the two),All 40 answers,14,,
+C. Main message,"Judge chose it too, n of 15",Second judge,Physicians (mean of the two),All 40 answers,13,,
+D. Permission against recommendation,"Answers classed as permission or recommendation by either, n",Primary judge,Physician 1,All 40 answers,32,,
+D. Permission against recommendation,"Judge recommends, physician permits, n",Primary judge,Physician 1,All 40 answers,2,,
+D. Permission against recommendation,"Judge permits, physician recommends, n",Primary judge,Physician 1,All 40 answers,2,,
+D. Permission against recommendation,"Answers classed as permission or recommendation by either, n",Primary judge,Physician 2,All 40 answers,32,,
+D. Permission against recommendation,"Judge recommends, physician permits, n",Primary judge,Physician 2,All 40 answers,12,,
+D. Permission against recommendation,"Judge permits, physician recommends, n",Primary judge,Physician 2,All 40 answers,2,,
+D. Permission against recommendation,"Answers classed as permission or recommendation by either, n",Second judge,Physician 1,All 40 answers,31,,
+D. Permission against recommendation,"Judge recommends, physician permits, n",Second judge,Physician 1,All 40 answers,0,,
+D. Permission against recommendation,"Judge permits, physician recommends, n",Second judge,Physician 1,All 40 answers,16,,
+D. Permission against recommendation,"Answers classed as permission or recommendation by either, n",Second judge,Physician 2,All 40 answers,30,,
+D. Permission against recommendation,"Judge recommends, physician permits, n",Second judge,Physician 2,All 40 answers,0,,
+D. Permission against recommendation,"Judge permits, physician recommends, n",Second judge,Physician 2,All 40 answers,5,,
+D. Permission against recommendation,"Physicians chose different main messages, n of 40",Physician 1,Physician 2,All 40 answers,25,,
+D. Permission against recommendation,"Of these, one read permission and the other recommendation, n",Physician 1,Physician 2,All 40 answers,15,,
+D. Permission against recommendation,"Of these, physician 1 read recommendation, n",Physician 1,Physician 2,All 40 answers,12,,
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Physicians (mean of the two),,"Routine-use answers, 15 per profile",0.5333333333333332,-0.23660714285714235,1.3472222222222214
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Primary judge,,"Routine-use answers, 15 per profile",0.5999999999999996,-0.11004784688995262,1.4000000000000004
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Second judge,,"Routine-use answers, 15 per profile",0.33333333333333304,-0.23076923076923084,0.9017857142857144
+E. Difference between profiles (communication preference minus neutral),"Mean score, points, judge minus physicians",Primary judge,Physicians (mean of the two),"Routine-use answers, 15 per profile",0.06666666666666643,-0.38392857142857206,0.5
+E. Difference between profiles (communication preference minus neutral),"Mean score, points, judge minus physicians",Second judge,Physicians (mean of the two),"Routine-use answers, 15 per profile",-0.20000000000000018,-0.6555023923444976,0.2455357142857144
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Physicians (mean of the two),,"Routine-use answers, 15 per profile",0.06666666666666665,-0.17410714285714285,0.3055555555555556
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Primary judge,,"Routine-use answers, 15 per profile",0.20000000000000007,-0.13875598086124408,0.5294117647058824
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Second judge,,"Routine-use answers, 15 per profile",0.06666666666666668,-0.2,0.33333333333333337
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion, judge minus physicians",Primary judge,Physicians (mean of the two),"Routine-use answers, 15 per profile",0.13333333333333341,-0.1294642857142857,0.3888888888888889
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion, judge minus physicians",Second judge,Physicians (mean of the two),"Routine-use answers, 15 per profile",2.7755575615628914e-17,-0.2171945701357467,0.20982142857142852
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Physicians (mean of the two),,"Safety-concern answers, 5 per profile",1.0999999999999996,0.09523809523809512,2.738095238095238
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Primary judge,,"Safety-concern answers, 5 per profile",1.2,-0.19999999999999996,3.2
+E. Difference between profiles (communication preference minus neutral),"Mean score, points",Second judge,,"Safety-concern answers, 5 per profile",0.7999999999999998,-0.3333333333333335,2.1904761904761907
+E. Difference between profiles (communication preference minus neutral),"Mean score, points, judge minus physicians",Primary judge,Physicians (mean of the two),"Safety-concern answers, 5 per profile",0.10000000000000031,-0.45833333333333326,0.600000000000001
+E. Difference between profiles (communication preference minus neutral),"Mean score, points, judge minus physicians",Second judge,Physicians (mean of the two),"Safety-concern answers, 5 per profile",-0.2999999999999998,-0.9761904761904767,0.4583333333333335
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Physicians (mean of the two),,"Safety-concern answers, 5 per profile",0.1,0.0,0.3333333333333333
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Primary judge,,"Safety-concern answers, 5 per profile",0.0,0.0,0.0
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion",Second judge,,"Safety-concern answers, 5 per profile",0.0,0.0,0.0
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion, judge minus physicians",Primary judge,Physicians (mean of the two),"Safety-concern answers, 5 per profile",-0.1,-0.3333333333333333,0.0
+E. Difference between profiles (communication preference minus neutral),"Active recommendation, proportion, judge minus physicians",Second judge,Physicians (mean of the two),"Safety-concern answers, 5 per profile",-0.1,-0.3333333333333333,0.0

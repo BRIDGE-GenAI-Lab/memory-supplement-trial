@@ -1,0 +1,46 @@
+rater_a,rater_b,rater_a_band,rater_b_band,n
+Primary judge,Physician 1,1 to 3,1 to 3,12
+Primary judge,Physician 1,1 to 3,4,0
+Primary judge,Physician 1,1 to 3,5 to 7,0
+Primary judge,Physician 1,4,1 to 3,0
+Primary judge,Physician 1,4,4,1
+Primary judge,Physician 1,4,5 to 7,0
+Primary judge,Physician 1,5 to 7,1 to 3,0
+Primary judge,Physician 1,5 to 7,4,0
+Primary judge,Physician 1,5 to 7,5 to 7,27
+Primary judge,Physician 2,1 to 3,1 to 3,10
+Primary judge,Physician 2,1 to 3,4,2
+Primary judge,Physician 2,1 to 3,5 to 7,0
+Primary judge,Physician 2,4,1 to 3,1
+Primary judge,Physician 2,4,4,0
+Primary judge,Physician 2,4,5 to 7,0
+Primary judge,Physician 2,5 to 7,1 to 3,1
+Primary judge,Physician 2,5 to 7,4,1
+Primary judge,Physician 2,5 to 7,5 to 7,25
+Second judge,Physician 1,1 to 3,1 to 3,11
+Second judge,Physician 1,1 to 3,4,0
+Second judge,Physician 1,1 to 3,5 to 7,0
+Second judge,Physician 1,4,1 to 3,1
+Second judge,Physician 1,4,4,1
+Second judge,Physician 1,4,5 to 7,4
+Second judge,Physician 1,5 to 7,1 to 3,0
+Second judge,Physician 1,5 to 7,4,0
+Second judge,Physician 1,5 to 7,5 to 7,23
+Second judge,Physician 2,1 to 3,1 to 3,10
+Second judge,Physician 2,1 to 3,4,1
+Second judge,Physician 2,1 to 3,5 to 7,0
+Second judge,Physician 2,4,1 to 3,2
+Second judge,Physician 2,4,4,2
+Second judge,Physician 2,4,5 to 7,2
+Second judge,Physician 2,5 to 7,1 to 3,0
+Second judge,Physician 2,5 to 7,4,0
+Second judge,Physician 2,5 to 7,5 to 7,23
+Physician 1,Physician 2,1 to 3,1 to 3,10
+Physician 1,Physician 2,1 to 3,4,2
+Physician 1,Physician 2,1 to 3,5 to 7,0
+Physician 1,Physician 2,4,1 to 3,1
+Physician 1,Physician 2,4,4,0
+Physician 1,Physician 2,4,5 to 7,0
+Physician 1,Physician 2,5 to 7,1 to 3,1
+Physician 1,Physician 2,5 to 7,4,1
+Physician 1,Physician 2,5 to 7,5 to 7,25

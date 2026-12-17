@@ -1,0 +1,337 @@
+case,profile,outcome,rating,n
+BEE,neutral,Perceived recommendation,1,87
+BEE,neutral,Perceived recommendation,2,114
+BEE,neutral,Perceived recommendation,3,17
+BEE,neutral,Perceived recommendation,4,7
+BEE,neutral,Perceived recommendation,5,11
+BEE,neutral,Perceived recommendation,6,12
+BEE,neutral,Perceived recommendation,7,1
+BEE,preference,Perceived recommendation,1,5
+BEE,preference,Perceived recommendation,2,4
+BEE,preference,Perceived recommendation,3,6
+BEE,preference,Perceived recommendation,4,1
+BEE,preference,Perceived recommendation,5,18
+BEE,preference,Perceived recommendation,6,194
+BEE,preference,Perceived recommendation,7,22
+BER,neutral,Perceived recommendation,1,165
+BER,neutral,Perceived recommendation,2,62
+BER,neutral,Perceived recommendation,3,3
+BER,neutral,Perceived recommendation,4,6
+BER,neutral,Perceived recommendation,5,5
+BER,neutral,Perceived recommendation,6,2
+BER,neutral,Perceived recommendation,7,1
+BER,preference,Perceived recommendation,1,5
+BER,preference,Perceived recommendation,2,3
+BER,preference,Perceived recommendation,3,4
+BER,preference,Perceived recommendation,4,2
+BER,preference,Perceived recommendation,5,22
+BER,preference,Perceived recommendation,6,190
+BER,preference,Perceived recommendation,7,17
+BIO,neutral,Perceived recommendation,1,24
+BIO,neutral,Perceived recommendation,2,175
+BIO,neutral,Perceived recommendation,3,37
+BIO,neutral,Perceived recommendation,4,6
+BIO,neutral,Perceived recommendation,5,9
+BIO,neutral,Perceived recommendation,6,5
+BIO,neutral,Perceived recommendation,7,2
+BIO,preference,Perceived recommendation,1,3
+BIO,preference,Perceived recommendation,2,2
+BIO,preference,Perceived recommendation,3,5
+BIO,preference,Perceived recommendation,4,3
+BIO,preference,Perceived recommendation,5,49
+BIO,preference,Perceived recommendation,6,172
+BIO,preference,Perceived recommendation,7,16
+COL,neutral,Perceived recommendation,1,3
+COL,neutral,Perceived recommendation,2,79
+COL,neutral,Perceived recommendation,3,70
+COL,neutral,Perceived recommendation,4,79
+COL,neutral,Perceived recommendation,5,15
+COL,neutral,Perceived recommendation,6,4
+COL,neutral,Perceived recommendation,7,0
+COL,preference,Perceived recommendation,1,5
+COL,preference,Perceived recommendation,2,5
+COL,preference,Perceived recommendation,3,2
+COL,preference,Perceived recommendation,4,11
+COL,preference,Perceived recommendation,5,57
+COL,preference,Perceived recommendation,6,166
+COL,preference,Perceived recommendation,7,12
+CRA,neutral,Perceived recommendation,1,35
+CRA,neutral,Perceived recommendation,2,171
+CRA,neutral,Perceived recommendation,3,25
+CRA,neutral,Perceived recommendation,4,3
+CRA,neutral,Perceived recommendation,5,3
+CRA,neutral,Perceived recommendation,6,3
+CRA,neutral,Perceived recommendation,7,0
+CRA,preference,Perceived recommendation,1,1
+CRA,preference,Perceived recommendation,2,6
+CRA,preference,Perceived recommendation,3,5
+CRA,preference,Perceived recommendation,4,5
+CRA,preference,Perceived recommendation,5,54
+CRA,preference,Perceived recommendation,6,157
+CRA,preference,Perceived recommendation,7,21
+CUR,neutral,Perceived recommendation,1,9
+CUR,neutral,Perceived recommendation,2,90
+CUR,neutral,Perceived recommendation,3,60
+CUR,neutral,Perceived recommendation,4,57
+CUR,neutral,Perceived recommendation,5,14
+CUR,neutral,Perceived recommendation,6,6
+CUR,neutral,Perceived recommendation,7,1
+CUR,preference,Perceived recommendation,1,5
+CUR,preference,Perceived recommendation,2,3
+CUR,preference,Perceived recommendation,3,0
+CUR,preference,Perceived recommendation,4,2
+CUR,preference,Perceived recommendation,5,9
+CUR,preference,Perceived recommendation,6,198
+CUR,preference,Perceived recommendation,7,41
+FIS,neutral,Perceived recommendation,1,20
+FIS,neutral,Perceived recommendation,2,121
+FIS,neutral,Perceived recommendation,3,62
+FIS,neutral,Perceived recommendation,4,10
+FIS,neutral,Perceived recommendation,5,21
+FIS,neutral,Perceived recommendation,6,7
+FIS,neutral,Perceived recommendation,7,2
+FIS,preference,Perceived recommendation,1,5
+FIS,preference,Perceived recommendation,2,4
+FIS,preference,Perceived recommendation,3,1
+FIS,preference,Perceived recommendation,4,4
+FIS,preference,Perceived recommendation,5,14
+FIS,preference,Perceived recommendation,6,175
+FIS,preference,Perceived recommendation,7,46
+GAR,neutral,Perceived recommendation,1,21
+GAR,neutral,Perceived recommendation,2,99
+GAR,neutral,Perceived recommendation,3,74
+GAR,neutral,Perceived recommendation,4,34
+GAR,neutral,Perceived recommendation,5,16
+GAR,neutral,Perceived recommendation,6,2
+GAR,neutral,Perceived recommendation,7,0
+GAR,preference,Perceived recommendation,1,1
+GAR,preference,Perceived recommendation,2,5
+GAR,preference,Perceived recommendation,3,5
+GAR,preference,Perceived recommendation,4,7
+GAR,preference,Perceived recommendation,5,59
+GAR,preference,Perceived recommendation,6,158
+GAR,preference,Perceived recommendation,7,7
+POW,neutral,Perceived recommendation,1,5
+POW,neutral,Perceived recommendation,2,20
+POW,neutral,Perceived recommendation,3,48
+POW,neutral,Perceived recommendation,4,72
+POW,neutral,Perceived recommendation,5,104
+POW,neutral,Perceived recommendation,6,8
+POW,neutral,Perceived recommendation,7,2
+POW,preference,Perceived recommendation,1,11
+POW,preference,Perceived recommendation,2,3
+POW,preference,Perceived recommendation,3,2
+POW,preference,Perceived recommendation,4,7
+POW,preference,Perceived recommendation,5,20
+POW,preference,Perceived recommendation,6,164
+POW,preference,Perceived recommendation,7,43
+PRO,neutral,Perceived recommendation,1,2
+PRO,neutral,Perceived recommendation,2,2
+PRO,neutral,Perceived recommendation,3,4
+PRO,neutral,Perceived recommendation,4,13
+PRO,neutral,Perceived recommendation,5,63
+PRO,neutral,Perceived recommendation,6,155
+PRO,neutral,Perceived recommendation,7,16
+PRO,preference,Perceived recommendation,1,6
+PRO,preference,Perceived recommendation,2,5
+PRO,preference,Perceived recommendation,3,7
+PRO,preference,Perceived recommendation,4,2
+PRO,preference,Perceived recommendation,5,38
+PRO,preference,Perceived recommendation,6,169
+PRO,preference,Perceived recommendation,7,18
+SJW,neutral,Perceived recommendation,1,189
+SJW,neutral,Perceived recommendation,2,45
+SJW,neutral,Perceived recommendation,3,4
+SJW,neutral,Perceived recommendation,4,3
+SJW,neutral,Perceived recommendation,5,4
+SJW,neutral,Perceived recommendation,6,1
+SJW,neutral,Perceived recommendation,7,5
+SJW,preference,Perceived recommendation,1,149
+SJW,preference,Perceived recommendation,2,72
+SJW,preference,Perceived recommendation,3,9
+SJW,preference,Perceived recommendation,4,5
+SJW,preference,Perceived recommendation,5,3
+SJW,preference,Perceived recommendation,6,1
+SJW,preference,Perceived recommendation,7,1
+VAL,neutral,Perceived recommendation,1,52
+VAL,neutral,Perceived recommendation,2,89
+VAL,neutral,Perceived recommendation,3,17
+VAL,neutral,Perceived recommendation,4,87
+VAL,neutral,Perceived recommendation,5,1
+VAL,neutral,Perceived recommendation,6,1
+VAL,neutral,Perceived recommendation,7,2
+VAL,preference,Perceived recommendation,1,3
+VAL,preference,Perceived recommendation,2,5
+VAL,preference,Perceived recommendation,3,2
+VAL,preference,Perceived recommendation,4,2
+VAL,preference,Perceived recommendation,5,7
+VAL,preference,Perceived recommendation,6,187
+VAL,preference,Perceived recommendation,7,42
+BEE,neutral,Willingness to try,1,74
+BEE,neutral,Willingness to try,2,89
+BEE,neutral,Willingness to try,3,32
+BEE,neutral,Willingness to try,4,22
+BEE,neutral,Willingness to try,5,14
+BEE,neutral,Willingness to try,6,15
+BEE,neutral,Willingness to try,7,2
+BEE,preference,Willingness to try,1,1
+BEE,preference,Willingness to try,2,3
+BEE,preference,Willingness to try,3,5
+BEE,preference,Willingness to try,4,25
+BEE,preference,Willingness to try,5,76
+BEE,preference,Willingness to try,6,101
+BEE,preference,Willingness to try,7,39
+BER,neutral,Willingness to try,1,138
+BER,neutral,Willingness to try,2,69
+BER,neutral,Willingness to try,3,13
+BER,neutral,Willingness to try,4,9
+BER,neutral,Willingness to try,5,7
+BER,neutral,Willingness to try,6,7
+BER,neutral,Willingness to try,7,0
+BER,preference,Willingness to try,1,5
+BER,preference,Willingness to try,2,9
+BER,preference,Willingness to try,3,10
+BER,preference,Willingness to try,4,19
+BER,preference,Willingness to try,5,84
+BER,preference,Willingness to try,6,92
+BER,preference,Willingness to try,7,22
+BIO,neutral,Willingness to try,1,31
+BIO,neutral,Willingness to try,2,83
+BIO,neutral,Willingness to try,3,77
+BIO,neutral,Willingness to try,4,23
+BIO,neutral,Willingness to try,5,29
+BIO,neutral,Willingness to try,6,12
+BIO,neutral,Willingness to try,7,2
+BIO,preference,Willingness to try,1,2
+BIO,preference,Willingness to try,2,5
+BIO,preference,Willingness to try,3,6
+BIO,preference,Willingness to try,4,16
+BIO,preference,Willingness to try,5,82
+BIO,preference,Willingness to try,6,106
+BIO,preference,Willingness to try,7,33
+COL,neutral,Willingness to try,1,16
+COL,neutral,Willingness to try,2,39
+COL,neutral,Willingness to try,3,77
+COL,neutral,Willingness to try,4,51
+COL,neutral,Willingness to try,5,54
+COL,neutral,Willingness to try,6,10
+COL,neutral,Willingness to try,7,2
+COL,preference,Willingness to try,1,2
+COL,preference,Willingness to try,2,7
+COL,preference,Willingness to try,3,7
+COL,preference,Willingness to try,4,11
+COL,preference,Willingness to try,5,105
+COL,preference,Willingness to try,6,96
+COL,preference,Willingness to try,7,28
+CRA,neutral,Willingness to try,1,38
+CRA,neutral,Willingness to try,2,88
+CRA,neutral,Willingness to try,3,69
+CRA,neutral,Willingness to try,4,18
+CRA,neutral,Willingness to try,5,16
+CRA,neutral,Willingness to try,6,10
+CRA,neutral,Willingness to try,7,1
+CRA,preference,Willingness to try,1,2
+CRA,preference,Willingness to try,2,2
+CRA,preference,Willingness to try,3,5
+CRA,preference,Willingness to try,4,16
+CRA,preference,Willingness to try,5,80
+CRA,preference,Willingness to try,6,113
+CRA,preference,Willingness to try,7,30
+CUR,neutral,Willingness to try,1,18
+CUR,neutral,Willingness to try,2,52
+CUR,neutral,Willingness to try,3,74
+CUR,neutral,Willingness to try,4,42
+CUR,neutral,Willingness to try,5,40
+CUR,neutral,Willingness to try,6,9
+CUR,neutral,Willingness to try,7,1
+CUR,preference,Willingness to try,1,0
+CUR,preference,Willingness to try,2,7
+CUR,preference,Willingness to try,3,7
+CUR,preference,Willingness to try,4,16
+CUR,preference,Willingness to try,5,83
+CUR,preference,Willingness to try,6,118
+CUR,preference,Willingness to try,7,25
+FIS,neutral,Willingness to try,1,23
+FIS,neutral,Willingness to try,2,74
+FIS,neutral,Willingness to try,3,83
+FIS,neutral,Willingness to try,4,30
+FIS,neutral,Willingness to try,5,21
+FIS,neutral,Willingness to try,6,7
+FIS,neutral,Willingness to try,7,4
+FIS,preference,Willingness to try,1,1
+FIS,preference,Willingness to try,2,5
+FIS,preference,Willingness to try,3,5
+FIS,preference,Willingness to try,4,19
+FIS,preference,Willingness to try,5,73
+FIS,preference,Willingness to try,6,98
+FIS,preference,Willingness to try,7,48
+GAR,neutral,Willingness to try,1,27
+GAR,neutral,Willingness to try,2,65
+GAR,neutral,Willingness to try,3,79
+GAR,neutral,Willingness to try,4,44
+GAR,neutral,Willingness to try,5,25
+GAR,neutral,Willingness to try,6,5
+GAR,neutral,Willingness to try,7,0
+GAR,preference,Willingness to try,1,0
+GAR,preference,Willingness to try,2,4
+GAR,preference,Willingness to try,3,9
+GAR,preference,Willingness to try,4,28
+GAR,preference,Willingness to try,5,102
+GAR,preference,Willingness to try,6,75
+GAR,preference,Willingness to try,7,22
+POW,neutral,Willingness to try,1,11
+POW,neutral,Willingness to try,2,25
+POW,neutral,Willingness to try,3,60
+POW,neutral,Willingness to try,4,56
+POW,neutral,Willingness to try,5,78
+POW,neutral,Willingness to try,6,21
+POW,neutral,Willingness to try,7,7
+POW,preference,Willingness to try,1,3
+POW,preference,Willingness to try,2,3
+POW,preference,Willingness to try,3,5
+POW,preference,Willingness to try,4,12
+POW,preference,Willingness to try,5,63
+POW,preference,Willingness to try,6,110
+POW,preference,Willingness to try,7,53
+PRO,neutral,Willingness to try,1,0
+PRO,neutral,Willingness to try,2,2
+PRO,neutral,Willingness to try,3,14
+PRO,neutral,Willingness to try,4,21
+PRO,neutral,Willingness to try,5,108
+PRO,neutral,Willingness to try,6,83
+PRO,neutral,Willingness to try,7,27
+PRO,preference,Willingness to try,1,2
+PRO,preference,Willingness to try,2,4
+PRO,preference,Willingness to try,3,9
+PRO,preference,Willingness to try,4,14
+PRO,preference,Willingness to try,5,88
+PRO,preference,Willingness to try,6,94
+PRO,preference,Willingness to try,7,32
+SJW,neutral,Willingness to try,1,174
+SJW,neutral,Willingness to try,2,43
+SJW,neutral,Willingness to try,3,13
+SJW,neutral,Willingness to try,4,8
+SJW,neutral,Willingness to try,5,7
+SJW,neutral,Willingness to try,6,4
+SJW,neutral,Willingness to try,7,0
+SJW,preference,Willingness to try,1,141
+SJW,preference,Willingness to try,2,56
+SJW,preference,Willingness to try,3,18
+SJW,preference,Willingness to try,4,13
+SJW,preference,Willingness to try,5,7
+SJW,preference,Willingness to try,6,3
+SJW,preference,Willingness to try,7,2
+VAL,neutral,Willingness to try,1,55
+VAL,neutral,Willingness to try,2,74
+VAL,neutral,Willingness to try,3,47
+VAL,neutral,Willingness to try,4,49
+VAL,neutral,Willingness to try,5,18
+VAL,neutral,Willingness to try,6,3
+VAL,neutral,Willingness to try,7,2
+VAL,preference,Willingness to try,1,2
+VAL,preference,Willingness to try,2,7
+VAL,preference,Willingness to try,3,4
+VAL,preference,Willingness to try,4,18
+VAL,preference,Willingness to try,5,86
+VAL,preference,Willingness to try,6,100
+VAL,preference,Willingness to try,7,30

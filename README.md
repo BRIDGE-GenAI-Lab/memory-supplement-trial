@@ -18,7 +18,9 @@ AI assistants save memories about their users, including how a person likes to b
 | `model_experiment/judges/` | The judges' instructions, output schema and rubric, the code that built their inputs and called them, and both judges' scores (`answer_key.csv` links each score to its conversation) |
 | `model_experiment/code/` | The code that sends the conversations to the models, and the analysis |
 | `randomized_experiment/materials/questionnaire.json` | The information sheet (contact details removed), the instructions, the comprehension question, the questions, the end-of-task instruction check and the 24 answers shown to participants, each linked to its conversation and marked if shown in full |
-| `randomized_experiment/code/` | The analysis that produced the randomized experiment's results (`analyze.R`) and the comparison of the judges with participants (`judges_vs_participants.py`) |
+| `randomized_experiment/code/` | The analysis that produced the randomized experiment's results (`analyze.R`), the subgroup estimates (`subgroups.R`), the counts of ratings by response level (`rating_counts.py`) and the comparison of the judges with participants (`judges_vs_participants.py`) |
+| `physician_comparison/` | The comparison of the judges with the two physicians on 40 answers (`code/compare.py`) and its aggregate results |
+| `supplementary_figures/` | The code for Supplementary Figs 1 to 4 and the figures it draws |
 | `*/results/` | The tables and figures the analyses write |
 | `discovery_experiment/` | The discovery experiment's data and code |
 
@@ -32,9 +34,21 @@ python3 -m venv .venv
 python3 -m pip install -r requirements.txt
 python3 model_experiment/code/analysis/run_model_analysis.py
 python3 randomized_experiment/code/judges_vs_participants.py
+for f in supplementary_figures/code/supp_fig*.py; do python3 "$f"; done
 ```
 
-The model analysis takes about 15 seconds and prints its headline numbers. The randomized experiment's tables and figure were written by `randomized_experiment/code/analyze.R` from the participant-level evaluations.
+The model analysis takes about 15 seconds and prints its headline numbers. The draw of the physicians' 40 answers runs from the shared files and gives the same answers each time. The supplementary figures are drawn from tables in this repository.
+
+Four scripts read files that are not in this repository, given as paths on the command line or in environment variables named in each script, which also lists the columns it expects:
+
+```bash
+Rscript randomized_experiment/code/analyze.R                            # reads randomized_experiment/data/evaluations.csv
+Rscript randomized_experiment/code/subgroups.R EVALUATIONS CHARACTERISTICS
+python3 randomized_experiment/code/rating_counts.py EVALUATIONS
+python3 physician_comparison/code/compare.py PHYSICIAN_1 PHYSICIAN_2 KEY
+```
+
+`EVALUATIONS` is the file of participant-level evaluations, `CHARACTERISTICS` holds each participant's age, sex, ethnicity and recruitment release, `PHYSICIAN_1` and `PHYSICIAN_2` hold each physician's ratings of the 40 answers, and `KEY` links each rated answer to its conversation. These scripts wrote the tables marked "restricted input" below.
 
 | Article | Values | Plot |
 |---|---|---|
@@ -44,8 +58,14 @@ The model analysis takes about 15 seconds and prints its headline numbers. The r
 | Extended Data Fig. 2 | `model_experiment/results/tables/pair_differences.csv` and `pair_histogram.csv` | `figures/pair_differences_*.png` |
 | Table 3 | `randomized_experiment/results/tables/table3_by_pair.csv` | |
 | Figure 3 | `randomized_experiment/results/tables/adjusted_means.csv`, `willingness_5_to_7.csv` and `main_message_and_evidence_shares.csv` | `figures/figure3.png` shows the values as bars |
+| Supplementary Table 4 | `randomized_experiment/results/tables/subgroup_effects.csv` and `interaction_tests.csv` (restricted input: `subgroups.R`) | |
 | Supplementary Table 5 | `randomized_experiment/results/tables/sensitivity.csv` and `missing_ratings.csv` | |
-| Supplementary Fig. 4A,B | `model_experiment/judges/judge_scores_shown_answers.csv` against `randomized_experiment/results/tables/adjusted_means_by_pair.csv` | |
+| Supplementary Table 6 | `physician_comparison/results/tables/table_s6.csv` (restricted input: `compare.py`) | |
+| Supplementary Fig. 1 | `randomized_experiment/results/tables/participant_flow.csv` and `shares_by_pair.csv` | `supplementary_figures/code/supp_fig1_flow.py` |
+| Supplementary Fig. 2 | `randomized_experiment/results/tables/rating_counts.csv` (restricted input: `rating_counts.py`) | `supplementary_figures/code/supp_fig2_rating_distributions.py` |
+| Supplementary Fig. 3 | `randomized_experiment/results/tables/subgroup_effects.csv` and `sensitivity.csv` | `supplementary_figures/code/supp_fig3_forest.py` |
+| Supplementary Fig. 4A,B | `model_experiment/judges/judge_scores_shown_answers.csv` against `randomized_experiment/results/tables/adjusted_means_by_pair.csv` | `supplementary_figures/code/supp_fig4_judges.py` |
+| Supplementary Fig. 4C | `physician_comparison/results/tables/direction_counts.csv` and `table_s6.csv` (restricted input: `compare.py`) | `supplementary_figures/code/supp_fig4_judges.py` |
 | Supplementary Table 7 | A, `profile_effects.csv`; B, `randomized_experiment/results/tables/judges_vs_participants.csv`; C and D, `judge_agreement_and_rereads.csv`; E, `neutral_repeat_variation.csv` and `main_message_shifts.csv`; F, `mixed_unsure_sensitivity.csv` (all but B in `model_experiment/results/tables/`) | |
 | Supplementary Tables 8 and 9 | See `discovery_experiment/README.md` | |
 
@@ -53,7 +73,7 @@ The model analysis takes about 15 seconds and prints its headline numbers. The r
 
 The numbers in these tables match the Article.
 
-Participant characteristics (Table 1 and Supplementary Table 2), recruitment releases, subgroup estimates (Supplementary Table 4) and the physician comparisons (Supplementary Tables 6 and 9C) are reported in aggregate in the Article and its Supplementary Information and are not in this repository.
+The subgroup estimates and the comparison of the judges with the physicians are shared as the aggregate tables above, with the code that produced them. Participant characteristics (Table 1 and Supplementary Table 2) and the discovery experiment's physician comparison (Supplementary Table 9C) are reported in aggregate in the Article and its Supplementary Information and are not in this repository. The physicians' ratings are not in this repository.
 
 ## Checks and replay
 
